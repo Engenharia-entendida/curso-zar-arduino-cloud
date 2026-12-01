@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+**/arduino_secrets.h
+**/secrets.h
+**/secrets.json
+**/*credentials*.json
+*.pem
+*.key
+build/
+.pio/
+node_modules/
+*.bin
+*.elf
+*.hex
