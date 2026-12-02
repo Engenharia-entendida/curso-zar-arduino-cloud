@@ -1,31 +1,30 @@
-# Preparação da bancada
+# Preparação para as quatro aulas publicadas
 
-## Materiais
+[Voltar ao curso](../README.md)
 
-- ZAR V1 e documentação da revisão utilizada.
-- Cabo USB de dados, computador e navegador.
-- Fonte DC adequada à placa, preferencialmente com limitação de corrente para os primeiros testes.
-- Multímetro e cabos identificados.
-- Para as aulas 3 e 4, iluminação pronta para 12 Vcc, fonte de 12 V e fusível dimensionado para a carga e os cabos.
-- Conta Arduino Cloud e Wi-Fi de 2,4 GHz.
+## Materiais por etapa
 
-A corrente mínima da fonte depende dos periféricos e relés ativos. O valor validado e o orçamento de consumo serão adicionados com a documentação elétrica da revisão. Confira a especificação fornecida com sua placa.
+| Aula | Preparação |
+| --- | --- |
+| 1 | Assistir à introdução e consultar a placa/documentação; sem montagem obrigatória |
+| 2 | ZAR V1, cabo USB de dados, computador, Agent, conta Arduino e Wi-Fi 2,4 GHz |
+| 3 | Reutilizar a configuração Cloud; adicionar a montagem de iluminação e alimentação da placa |
+| 4 | Montagem testada da aula 3, Arduino IoT Remote e aplicativo Alexa compatível |
 
-## Antes de alimentar
+Na aula 3, o instrutor demonstra uma lâmpada de **220 Vca** e alimenta a placa com **12 Vcc**. Esses valores pertencem a circuitos distintos. Para aprender o acionamento do relé sem rede elétrica, use a alternativa com iluminação pronta para 12 Vcc descrita no guia da aula 3.
 
-1. Identifique DC_IN, polaridade, bornes e revisão.
-2. Inspecione soldas, fios soltos e curtos.
-3. Faça testes de continuidade com o circuito desenergizado.
-4. Use somente baixa tensão DC nas montagens iniciais do curso.
-5. Confirme no documento da revisão como combinar USB e alimentação externa.
-6. Energize primeiro a placa e depois a montagem de carga, seguindo o roteiro da aula.
+A entrada DC_IN da ZAR aceita 9–24 Vcc. A corrente mínima da fonte depende dos periféricos e relés simultaneamente ativos; o orçamento de consumo validado será atualizado na próxima revisão. Confirme polaridade e a forma permitida de combinar USB e alimentação externa na documentação da revisão.
 
-Os contatos dos relés funcionam como chaves. A fonte da carga precisa fazer parte do circuito externo. A faixa 9–24 Vcc se refere a DC_IN.
+## Antes de montar
 
-## Como usar os arquivos
+Inspecione placa, cabos e bornes. Faça conexões e testes de continuidade com tudo desenergizado. Os contatos COM/NO/NC são chaves e não fornecem tensão por conta própria. Confirme a serigrafia do canal usado.
 
-Baixe o repositório em Code → Download ZIP ou clone com Git. Abra a pasta da aula e leia seu README. Quando o sketch estiver publicado, mantenha a pasta principal com o mesmo nome do arquivo .ino. As instruções específicas de bibliotecas e versão acompanharão cada sketch.
+Para iniciantes, faça a prática em baixa tensão. Intervenções em 127/220 V exigem profissional qualificado, proteções adequadas, prevenção de religamento e verificação da ausência de tensão. Leia a nota técnica da [aula 3](../aulas/aula-03-primeira-luz/README.md) antes de acompanhar a demonstração elétrica.
 
-## Credenciais
+## Conta, código e materiais
 
-Cadastre dados reais apenas nos campos de Secrets do Arduino Cloud ou em arquivos locais ignorados pelo Git. Antes de enviar ZIPs ou capturas, confira também se eles contêm credenciais.
+Use a conta Arduino que contém sua Thing para abrir o dashboard no celular e autorizar a skill Arduino na Alexa. A conta Amazon pode ter outro e-mail.
+
+Os vídeos estão publicados e vinculados aos guias. Sketches, diagramas finais e PDFs serão adicionados pelo instrutor. Quando baixar um sketch, mantenha a pasta com o mesmo nome do arquivo .ino e confira as bibliotecas e opções de compilação registradas com ele.
+
+Nunca publique senha de Wi-Fi, Secret Key, tokens ou exportações com credenciais. O .gitignore não protege uploads manuais nem arquivos compactados; revise o conteúdo antes de enviar.
