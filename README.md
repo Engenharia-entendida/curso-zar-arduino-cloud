@@ -1,6 +1,6 @@
 # Automação residencial com ZAR V1 e Arduino Cloud
 
-Curso gratuito do canal **Engenharia Entendida — Eng. DhanuzioAA**, com a **Zion Automation**. Este repositório acompanha as quatro aulas publicadas, da introdução à IoT ao controle da iluminação por voz.
+Curso gratuito do canal **Engenharia Entendida — Eng. DhanuzioAA**, com a **Zion Automation**. Este repositório acompanha as quatro aulas introdutórias publicadas e já está preparado para receber os arquivos da aula 5.
 
 ▶️ [Assistir à playlist completa](https://www.youtube.com/playlist?list=PLEWwp4-SKdTs)
 
@@ -15,20 +15,22 @@ Siga a numeração dos vídeos: a playlist pode aparecer em ordem decrescente.
 | 03 | Lâmpada pelo relé 0 com MCP23017 e dashboard | [Guia](aulas/aula-03-primeira-luz/README.md) | [Assistir](https://www.youtube.com/watch?v=JegsfpEbqhA) |
 | 04 | Arduino IoT Remote e integração com Alexa | [Guia](aulas/aula-04-dashboard/README.md) | [Assistir](https://www.youtube.com/watch?v=hU-_Ni0BwfI) |
 
-**Status:** vídeos publicados e guias alinhados às transcrições das aulas. Sketches, diagramas finais e PDFs aguardam envio do instrutor. A revisão documental não substitui testes do firmware ou da montagem.
+**Status:** aulas 1 a 4 publicadas, introdutórias e baseadas no código padrão do Arduino Cloud. Elas não possuem códigos ou circuitos separados para download. A partir da aula 5, os arquivos específicos serão disponibilizados neste repositório.
 
 ## Comece por aqui
 
 1. Leia a [preparação da bancada](docs/comece-aqui.md).
 2. Assista às aulas na ordem 1 → 2 → 3 → 4.
 3. Consulte o guia da aula e suas notas técnicas.
-4. Use as pastas de arquivos quando os materiais forem disponibilizados.
+4. Para os próximos projetos, consulte a [aula 5](aulas/aula-05/README.md), preparada para receber código e circuito.
 
 A aula 3 demonstra uma lâmpada em **220 Vca**, com a placa alimentada em **12 Vcc**. São circuitos distintos. Para iniciantes, o guia oferece uma prática equivalente em baixa tensão; intervenções na rede elétrica exigem profissional qualificado.
 
 ## Organização
 
-Cada aula contém codigo/, diagramas/ e materiais/. A aula 4 também contém dashboard/, com orientações para o aplicativo e a Alexa. Os caminhos existentes foram preservados para manter os links já compartilhados; o título e o conteúdo de cada guia seguem o vídeo publicado.
+As aulas 1 a 4 contêm somente os guias e os links dos vídeos. Não há arquivos de código ou circuito pendentes nessas aulas.
+
+A [aula 5](aulas/aula-05/README.md) está preparada com as pastas [codigo/](aulas/aula-05/codigo/README.md) e [circuito/](aulas/aula-05/circuito/README.md). O tema, o vídeo e os arquivos serão informados pelo instrutor. Os caminhos das primeiras aulas foram preservados para manter os links compartilhados.
 
 - [Referência da ZAR](docs/hardware-zar.md)
 - [Solução de problemas](docs/solucao-de-problemas.md)
