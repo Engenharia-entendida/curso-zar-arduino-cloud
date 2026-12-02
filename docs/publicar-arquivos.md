@@ -1,26 +1,25 @@
-# Como adicionar os materiais do curso
+# Como adicionar os arquivos a partir da aula 5
+
+As aulas 1 a 4 são introdutórias e não possuem código ou circuito separado para download. Não marque essas aulas como aguardando arquivos.
+
+## Aula 5 preparada
+
+- [Guia da aula 5](../aulas/aula-05/README.md)
+- [Código](../aulas/aula-05/codigo/README.md)
+- [Circuito](../aulas/aula-05/circuito/README.md)
 
 ## Envio pelo GitHub
 
-1. Abra a pasta da aula e escolha a subpasta adequada.
-2. Use Add file → Upload files e envie os arquivos.
-3. Escreva uma mensagem de commit indicando aula e alteração.
-4. Edite o README da aula e transforme o item pendente em um link relativo para o arquivo.
-5. Adicione o link do vídeo quando publicado.
+1. Abra a pasta codigo/ ou circuito/ da aula 5.
+2. Escolha Add file → Upload files e envie os arquivos.
+3. Confirme em Commit changes com uma descrição breve.
+4. Atualize o README da aula 5 com o tema, objetivo, vídeo e links dos arquivos.
+5. Registre as bibliotecas, versão do core ESP32, perfil da placa e resultado do teste.
 
-Para firmware Arduino, envie a pasta do sketch com todos os arquivos necessários. Registre biblioteca, versão do core, perfil de placa, configurações de memória e revisão de hardware usadas no teste. Mantenha revisões anteriores no histórico Git.
+Envie cada sketch .ino dentro de uma pasta de mesmo nome, com os arquivos auxiliares necessários. Em circuito/, envie o esquema PDF/PNG/SVG ou arquivo de projeto e identifique revisão, alimentação e conexões.
 
-## Revisão antes de disponibilizar
+## Antes de publicar
 
-- Verificar links e nomes dos arquivos.
-- Remover SSID privado, senhas, Secret Keys e tokens, inclusive de ZIPs e capturas.
-- Compilar e testar o sketch na placa da revisão indicada.
-- Conferir o diagrama com a montagem física.
-- Registrar comportamento ao ligar, reiniciar e reconectar.
-- Trocar o status para “material publicado e testado” somente depois dessas verificações.
+Remova senhas, Secret Keys e tokens, inclusive de ZIPs e capturas. O .gitignore não protege uploads manuais. Confira o circuito com a montagem e teste o firmware na revisão indicada antes de marcar o material como validado.
 
-O .gitignore ajuda no envio via Git local. Uploads pelo navegador e arquivos compactados exigem revisão manual.
-
-## Vídeos e versões
-
-Use links para vídeos hospedados no YouTube. Para cada aula, informe data do teste, revisão da placa, nome do sketch, dependências e resultado. Use Releases quando houver um conjunto de aulas validado para download.
+Use links para vídeos do YouTube. Repita a organização nas próximas aulas.
