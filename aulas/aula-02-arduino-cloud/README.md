@@ -1,60 +1,56 @@
-# Aula 02 — Primeiro alô do ESP32-S3
+# Aula 02 — Arduino Cloud e primeiro LED pelo dashboard
 
-[Voltar ao curso](../../README.md)
-
-**Status** — roteiro documentado. Código, diagrama final e materiais aguardam envio do instrutor.
-
-Vídeo da aula — link a adicionar.
+▶️ [Assistir à aula 02](https://www.youtube.com/watch?v=888dKlWo-rY)
 
 ## Objetivo
 
-Cadastrar a placa no Arduino Cloud, enviar o primeiro sketch e acompanhar sua conexão.
+Cadastrar a ZAR no Arduino Cloud, colocar o Device online e ligar/desligar o LED físico do GPIO48 pela internet.
 
 ## Materiais
 
-ZAR V1, computador, cabo USB de dados, Agent e Wi-Fi de 2,4 GHz.
+ZAR V1, cabo USB de dados, computador, Arduino Cloud Agent, conta Arduino e Wi-Fi de 2,4 GHz. Não há carga externa nesta montagem.
 
-## Passo a passo
+## Sequência mostrada
 
-1. Crie ou acesse sua conta Arduino Cloud.
-2. Instale e verifique o Arduino Cloud Agent. Confirme a porta USB.
-3. Crie um Device compatível com ESP32-S3 e guarde a Secret Key em local privado.
-4. Crie uma Thing e associe o Device pelo painel de dispositivo.
-5. Configure a rede e crie as variáveis previstas no exemplo.
-6. Confira o perfil ESP32S3 Dev Module e as opções de flash/PSRAM compatíveis com N16R2.
-7. Compile, envie pelo cabo e confira o log serial e o status ONLINE.
-8. Monte um indicador simples e observe a atualização de uptime.
+1. Criar a conta e conhecer os planos; preços e limites mostrados no vídeo podem mudar.
+2. Criar uma Thing e uma variável booleana para o LED, com leitura/escrita e atualização em mudança.
+3. Gerar o sketch e identificar setup, loop, ArduinoCloud.update() e o callback da variável.
+4. Criar um Device compatível com ESP32-S3, guardar o Device ID e a Secret Key e associá-lo à Thing.
+5. Instalar/verificar o Agent para comunicação USB com o navegador.
+6. Configurar rede Wi-Fi e Secret Key nos campos privados.
+7. Definir GPIO48 como saída. No callback, aplicar o valor da variável Cloud ao LED físico, ativo em HIGH.
+8. Criar um dashboard com widget Switch e vinculá-lo à variável do LED.
+9. Compilar e enviar pelo cabo; conferir conexão no monitor serial e Device ONLINE.
+10. Acionar o Switch e observar o LED da placa ligar e desligar.
 
-## Arduino Cloud
+## Detalhes que evitam confusão
 
-uptime_s — inteiro, somente leitura, atualização periódica. cloud_ok — booleano, somente leitura, com significado definido pelo firmware. O status ONLINE do Device é a referência de conexão.
+O vídeo inicialmente menciona outro pino, mas confirma **GPIO48 em 15:04**. Use nomes distintos para a constante do pino e a variável Cloud, respeitando maiúsculas/minúsculas do sketch gerado.
 
-## Como verificar
+Device representa a placa cadastrada; Thing organiza a configuração e as variáveis do projeto; dashboard é a interface vinculada às variáveis. Um dashboard não precisa corresponder exclusivamente a uma Thing.
 
-Upload concluído, firmware em execução e uptime atualizado no Cloud.
+O Agent permite o upload USB pelo navegador. O firmware usa Wi-Fi para conversar com a nuvem. Compilar, enviar e ficar ONLINE são etapas diferentes.
 
-## Desafio
+A gravação mostra USB CDC habilitado e modo USB OTG. Confira as opções disponíveis no core e na revisão da placa; não as aplique indistintamente a outros ESP32. Arduino IDE com sincronização/download do sketch é apresentado como alternativa ao upload pelo navegador.
 
-Explique a função de Device, Thing, variável, sketch, dashboard e Agent.
+## Navegação no vídeo
 
-## Arquivos a publicar
+- [2:52 — Device, Thing, variáveis e dashboard](https://www.youtube.com/watch?v=888dKlWo-rY&t=172s)
+- [5:37 — Criação do projeto](https://www.youtube.com/watch?v=888dKlWo-rY&t=337s)
+- [10:39 — Função do Agent](https://www.youtube.com/watch?v=888dKlWo-rY&t=639s)
+- [15:04 — LED no GPIO48](https://www.youtube.com/watch?v=888dKlWo-rY&t=904s)
+- [16:43 — Dashboard](https://www.youtube.com/watch?v=888dKlWo-rY&t=1003s)
+- [20:38 — Conexão e teste](https://www.youtube.com/watch?v=888dKlWo-rY&t=1238s)
 
-Sketch de conexão; exemplo de Secrets sem credenciais; checklist ilustrado.
+## Resultado esperado
 
-- [Código](codigo/README.md)
-- [Diagramas](diagramas/README.md)
-- [Materiais de apoio](materiais/README.md)
+O LED acompanha o Switch e o dispositivo fica online. Esta aula já inclui dashboard; uptime_s e cloud_ok do planejamento anterior não são requisitos do vídeo.
 
-## Registro do teste
 
-Preencher quando o material for publicado.
+## Materiais e validação
 
-| Campo | Registro |
-| --- | --- |
-| Revisão da ZAR | A preencher |
-| Sketch e versão | A preencher |
-| Bibliotecas e core ESP32 | A preencher |
-| Perfil e opções de compilação | A preencher |
-| Data e resultado do teste | A preencher |
+[Codigo](codigo/README.md) · [Diagramas](diagramas/README.md) · [Materiais de apoio](materiais/README.md)
 
-[Preparação](../../docs/comece-aqui.md) · [Solução de problemas](../../docs/solucao-de-problemas.md)
+Vídeo publicado. Arquivos finais aguardam envio do instrutor. Esta atualização documenta o conteúdo do vídeo; não representa um novo ensaio de bancada. Ao publicar o sketch, registrar revisão da placa, bibliotecas/core, opções de compilação e resultado do teste.
+
+[Voltar ao curso](../../README.md) · [Preparação](../../docs/comece-aqui.md)
