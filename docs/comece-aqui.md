@@ -25,6 +25,6 @@ Para iniciantes, faça a prática em baixa tensão. Intervenções em 127/220 V 
 
 Use a conta Arduino que contém sua Thing para abrir o dashboard no celular e autorizar a skill Arduino na Alexa. A conta Amazon pode ter outro e-mail.
 
-Os vídeos estão publicados e vinculados aos guias. Sketches, diagramas finais e PDFs serão adicionados pelo instrutor. Quando baixar um sketch, mantenha a pasta com o mesmo nome do arquivo .ino e confira as bibliotecas e opções de compilação registradas com ele.
+As aulas 1 a 4 são introdutórias e usam o código padrão do Arduino Cloud, com as adaptações mostradas nos vídeos. Não há código ou circuito separado para download nessas aulas. A partir da [aula 5](../aulas/aula-05/README.md), haverá arquivos específicos de código e circuito. Quando baixar um sketch, mantenha a pasta com o mesmo nome do arquivo .ino e confira as bibliotecas e opções de compilação registradas com ele.
 
 Nunca publique senha de Wi-Fi, Secret Key, tokens ou exportações com credenciais. O .gitignore não protege uploads manuais nem arquivos compactados; revise o conteúdo antes de enviar.
