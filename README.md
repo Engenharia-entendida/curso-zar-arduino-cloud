@@ -1,54 +1,53 @@
 # Automação residencial com ZAR V1 e Arduino Cloud
 
-Curso gratuito da **Zion Automation**, pensado para quem está começando em eletrônica e automação residencial. A cada aula, você conhece um recurso da placa e avança até controlar uma iluminação LED pelo celular.
+Curso gratuito do canal **Engenharia Entendida — Eng. DhanuzioAA**, com a **Zion Automation**. Este repositório acompanha as quatro aulas publicadas, da introdução à IoT ao controle da iluminação por voz.
+
+▶️ [Assistir à playlist completa](https://www.youtube.com/playlist?list=PLEWwp4-SKdTs)
+
+## Aulas publicadas
+
+Siga a numeração dos vídeos: a playlist pode aparecer em ordem decrescente.
+
+| Aula | Tema real do vídeo | Material | Vídeo |
+| --- | --- | --- | --- |
+| 01 | Introdução à IoT e apresentação da ZAR V1 | [Guia](aulas/aula-01-conhecendo-a-zar/README.md) | [Assistir](https://www.youtube.com/watch?v=EdMmEmTRRE4) |
+| 02 | Arduino Cloud, conexão e LED GPIO48 pelo dashboard | [Guia](aulas/aula-02-arduino-cloud/README.md) | [Assistir](https://www.youtube.com/watch?v=888dKlWo-rY) |
+| 03 | Lâmpada pelo relé 0 com MCP23017 e dashboard | [Guia](aulas/aula-03-primeira-luz/README.md) | [Assistir](https://www.youtube.com/watch?v=JegsfpEbqhA) |
+| 04 | Arduino IoT Remote e integração com Alexa | [Guia](aulas/aula-04-dashboard/README.md) | [Assistir](https://www.youtube.com/watch?v=hU-_Ni0BwfI) |
+
+**Status:** vídeos publicados e guias alinhados às transcrições das aulas. Sketches, diagramas finais e PDFs aguardam envio do instrutor. A revisão documental não substitui testes do firmware ou da montagem.
 
 ## Comece por aqui
 
 1. Leia a [preparação da bancada](docs/comece-aqui.md).
-2. Siga as aulas em ordem.
-3. Consulte o README da aula antes de montar ou gravar.
-4. Baixe os códigos e diagramas quando estiverem disponíveis nas pastas correspondentes.
+2. Assista às aulas na ordem 1 → 2 → 3 → 4.
+3. Consulte o guia da aula e suas notas técnicas.
+4. Use as pastas de arquivos quando os materiais forem disponibilizados.
 
-**Situação desta edição** — documentação inicial das aulas 1 a 4. Os sketches, diagramas finais, PDFs e links dos vídeos serão adicionados pelo instrutor. Pastas preparadas não indicam que esses arquivos já foram publicados ou testados.
-
-## Aulas
-
-| Aula | Tema | Resultado |
-| --- | --- | --- |
-| [01](aulas/aula-01-conhecendo-a-zar/README.md) | Tour pela Casa Zion | Reconhecer a ZAR e preparar a bancada |
-| [02](aulas/aula-02-arduino-cloud/README.md) | Primeiro alô do ESP32-S3 | Cadastrar Device e Thing, gravar e conectar |
-| [03](aulas/aula-03-primeira-luz/README.md) | A primeira luz | Acionar iluminação LED de 12 V com um relé |
-| [04](aulas/aula-04-dashboard/README.md) | A luz no celular | Controlar a iluminação pelo dashboard |
-
-A numeração segue a versão revisada do curso para iniciantes. Esta edição termina na aula 4.
-
-## A placa usada no curso
-
-ZAR V1 com ESP32-S3 N16R2, 16 MB de flash, 2 MB de PSRAM, alimentação DC_IN de 9 a 24 Vcc, 16 relés SRD-05VDC-SL-C, expansor MCP23017, oito entradas com PC817, quatro saídas MOSFET AOD4184A e quatro sensores ACS712ELCTR-05B-T nos relés superiores. Inclui OLED, buzzer, botões e LEDs nos GPIOs 47 e 48, ativos em nível alto.
-
-Confira as observações de hardware em [Referência da ZAR](docs/hardware-zar.md). A disponibilidade de um componente não estabelece o limite elétrico do conjunto.
+A aula 3 demonstra uma lâmpada em **220 Vca**, com a placa alimentada em **12 Vcc**. São circuitos distintos. Para iniciantes, o guia oferece uma prática equivalente em baixa tensão; intervenções na rede elétrica exigem profissional qualificado.
 
 ## Organização
 
-Cada aula contém um README e três pastas.
+Cada aula contém codigo/, diagramas/ e materiais/. A aula 4 também contém dashboard/, com orientações para o aplicativo e a Alexa. Os caminhos existentes foram preservados para manter os links já compartilhados; o título e o conteúdo de cada guia seguem o vídeo publicado.
 
-- `codigo/` recebe sketches e arquivos auxiliares.
-- `diagramas/` recebe esquemas e imagens de montagem.
-- `materiais/` recebe PDFs, listas e outros recursos.
+- [Referência da ZAR](docs/hardware-zar.md)
+- [Solução de problemas](docs/solucao-de-problemas.md)
+- [Como publicar os próximos arquivos](docs/publicar-arquivos.md)
 
-A aula 4 também contém `dashboard/`. A pasta `docs/` reúne preparação, hardware, solução de problemas e instruções de publicação.
+## A placa
+
+ZAR V1 com ESP32-S3 N16R2, alimentação DC_IN de 9 a 24 Vcc, 16 relés SRD-05VDC-SL-C, MCP23017, oito entradas PC817, quatro MOSFETs AOD4184A e quatro ACS712ELCTR-05B-T. LEDs GPIO47 e GPIO48 ativos em nível alto. Consulte a documentação da revisão para limites elétricos e mapa de conexões.
 
 ## Links
 
-- [Loja Zion Automation](https://loja.zionautomation.com.br/)
+- [Canal Engenharia Entendida](https://www.youtube.com/@Engenhariaentendida)
+- [Placa ZAR V1](https://loja.zionautomation.com.br/produto/placa-de-automacao-residencial-zar-v1/)
+- [Site Zion Automation](https://zionautomation.com.br/)
 - [Arduino Cloud](https://app.arduino.cc/)
 - [Documentação Arduino Cloud](https://docs.arduino.cc/arduino-cloud/)
-- Playlist do curso — link a adicionar pelo instrutor.
 
-## Dúvidas e problemas
+## Dúvidas e uso do material
 
-Abra uma Issue com a aula, revisão da placa, versão do código, comportamento esperado, erro observado e log sem credenciais. Nunca publique senha de Wi-Fi, Secret Key ou tokens.
-
-## Uso do material
+Abra uma Issue informando aula, revisão da placa, versão do código e erro observado. Não publique senhas, Secret Keys, tokens ou capturas com credenciais.
 
 Curso de acesso gratuito. Uma licença de reutilização ainda será definida pelo responsável. Consulte a Zion Automation para redistribuição ou uso comercial do conteúdo.
