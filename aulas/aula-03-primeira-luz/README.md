@@ -58,10 +58,10 @@ Relé desligado não equivale a circuito seguro para tocar. Para verificar ausê
 O comando no dashboard aciona o relé correto. Um widget ligado ou um clique mecânico não comprovam, isoladamente, a alimentação da carga. A aula não implementa ainda medição ACS712 ou controle de brilho por MOSFET.
 
 
-## Materiais e validação
+## Arquivos desta aula
 
-[Codigo](codigo/README.md) · [Diagramas](diagramas/README.md) · [Materiais de apoio](materiais/README.md)
+Esta é uma aula introdutória, baseada no código padrão gerado pelo Arduino Cloud e nas adaptações demonstradas no vídeo. **Não há código ou circuito separado para baixar nesta aula, nem material pendente de envio.** Acompanhe o vídeo e faça as configurações na sua própria conta.
 
-Vídeo publicado. Arquivos finais aguardam envio do instrutor. Esta atualização documenta o conteúdo do vídeo; não representa um novo ensaio de bancada. Ao publicar o sketch, registrar revisão da placa, bibliotecas/core, opções de compilação e resultado do teste.
+Os códigos e circuitos do curso serão disponibilizados **a partir da aula 5**.
 
-[Voltar ao curso](../../README.md) · [Preparação](../../docs/comece-aqui.md)
+[Voltar ao curso](../../README.md) · [Próxima etapa: aula 5](../aula-05/README.md)
