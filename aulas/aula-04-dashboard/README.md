@@ -1,65 +1,66 @@
-# Aula 04 — A luz no celular
+# Aula 04 — Aplicativo Arduino IoT Remote e Alexa
 
-[Voltar ao curso](../../README.md)
-
-**Status** — roteiro documentado. Código, diagrama final e materiais aguardam envio do instrutor.
-
-Vídeo da aula — link a adicionar.
+▶️ [Assistir à aula 04](https://www.youtube.com/watch?v=hU-_Ni0BwfI)
 
 ## Objetivo
 
-Controlar a mesma iluminação pelo dashboard do Arduino Cloud.
+Controlar a iluminação da aula 3 pelo celular e por comando de voz, integrando Arduino Cloud à Alexa.
 
-## Materiais
+## Pré-requisitos
 
-Montagem testada da aula 3, conta Arduino Cloud, navegador e celular.
+Montagem funcional da aula 3, Device online, conta Arduino com a Thing e o dashboard, aplicativo Arduino IoT Remote e aplicativo Alexa compatível com o celular. Confira a disponibilidade da integração no plano e na região usados.
 
-## Passo a passo
+## Parte 1 — Dashboard no celular
 
-1. Associe o firmware à Thing da placa e mantenha a rotina ArduinoCloud.update() no loop.
-2. Crie luzSalaCmd e luzSalaState conforme a tabela abaixo.
-3. No callback de comando, aplique o estado ao canal validado e atualize o estado reportado.
-4. Crie um dashboard, adicione Switch ligado a luzSalaCmd e indicador ligado a luzSalaState.
-5. Abra o dashboard no celular ou no Arduino IoT Remote e teste os dois estados.
-6. Teste reinício, perda de Wi-Fi e reconexão. Documente se o projeto reaplica ou descarta o comando salvo.
-7. Como extensão opcional, implemente Tudo Desligado e confira os limites do plano.
+1. Instalar o Arduino IoT Remote pela loja oficial do sistema.
+2. Entrar na mesma conta Arduino usada no navegador.
+3. Abrir o dashboard existente; não é necessário reconstruí-lo no telefone.
+4. Testar ligar/desligar a lâmpada e conferir o layout para celular.
 
-## Arduino Cloud
+## Parte 2 — Preparação no Arduino Cloud
 
-luzSalaCmd — booleano, leitura e escrita, em mudança. luzSalaState — booleano, somente leitura, em mudança. tudoDesligado — booleano opcional de leitura e escrita usado como evento, com retorno a false após processamento.
+1. Abrir a variável do LED na Thing.
+2. Alterar o tipo booleano para **Light/Luz**, compatível com a integração.
+3. Habilitar a integração com Alexa conforme a interface disponível.
+4. Conferir o sketch gerado após a troca de tipo, compilar e gravar novamente.
+5. Confirmar o Device online e o funcionamento do comando no dashboard.
 
-## Como verificar
+Não basta vincular qualquer booleano à Alexa: use um tipo compatível. O exemplo continua sendo liga/desliga; controle de brilho não é demonstrado nesta aula.
 
-Comando pelo celular altera a iluminação e o dashboard apresenta o estado reportado pelo firmware.
+## Parte 3 — Vinculação na Alexa
 
-## Desafio
+1. No aplicativo Alexa, abrir Skills e Games e localizar a skill oficial Arduino.
+2. Habilitar a skill e autenticar **a conta Arduino que contém a Thing**.
+3. Executar a descoberta de dispositivos e configurar a luz encontrada.
+4. Dar um nome reconhecível, como LED ou Luz da sala, e opcionalmente atribuir um cômodo.
+5. Testar pelo aplicativo Alexa e por voz: “Alexa, ligar LED” e “Alexa, apagar LED”.
 
-Renomear os widgets para um cômodo e repetir o teste de reconexão.
+## Esclarecimento sobre as contas
 
-## Arquivos a publicar
+O vídeo enfatiza usar o mesmo e-mail. Tecnicamente, o requisito é usar a mesma **conta Arduino** no navegador, no IoT Remote e na autorização da skill. A conta Amazon não precisa ter o mesmo endereço de e-mail da conta Arduino. O Echo, quando utilizado, precisa estar vinculado à conta Amazon que tem a skill habilitada.
 
-Sketch integrado; capturas/configuração do dashboard; roteiro de testes.
+Novas variáveis precisam de tipo compatível, integração habilitada e descoberta/sincronização na Alexa; não presuma que qualquer variável surgirá automaticamente. [Documentação oficial da integração](https://docs.arduino.cc/arduino-cloud/integrations/amazon-alexa/).
 
-- [Código](codigo/README.md)
-- [Diagramas](diagramas/README.md)
-- [Materiais de apoio](materiais/README.md)
+## Navegação no vídeo
 
-## Registro do teste
+- [1:53 — Aplicativo e login](https://www.youtube.com/watch?v=hU-_Ni0BwfI&t=113s)
+- [2:55 — Dashboard no celular](https://www.youtube.com/watch?v=hU-_Ni0BwfI&t=175s)
+- [3:28 — Variável Light e integração](https://www.youtube.com/watch?v=hU-_Ni0BwfI&t=208s)
+- [4:22 — Skill Arduino na Alexa](https://www.youtube.com/watch?v=hU-_Ni0BwfI&t=262s)
+- [5:43 — Descoberta e nome da luz](https://www.youtube.com/watch?v=hU-_Ni0BwfI&t=343s)
+- [7:29 — Teste por voz](https://www.youtube.com/watch?v=hU-_Ni0BwfI&t=449s)
 
-Preencher quando o material for publicado.
+## Verificação e dúvidas comuns
 
-| Campo | Registro |
-| --- | --- |
-| Revisão da ZAR | A preencher |
-| Sketch e versão | A preencher |
-| Bibliotecas e core ESP32 | A preencher |
-| Perfil e opções de compilação | A preencher |
-| Data e resultado do teste | A preencher |
+Teste separadamente IoT Remote, aplicativo Alexa e voz. Se o dashboard não aparecer, confira a conta Arduino. Se a luz não for descoberta, confira o tipo da variável, a integração, a autorização da skill e o estado online. O vídeo relata dificuldade de vinculação em um Android antigo e conclui a configuração em outro celular.
 
-[Preparação](../../docs/comece-aqui.md) · [Solução de problemas](../../docs/solucao-de-problemas.md)
+A pasta mantém o nome histórico aula-04-dashboard para preservar links; seu tema agora é aplicativo e Alexa. [Configuração e capturas](dashboard/README.md).
 
-## Significado do estado exibido
 
-luzSalaState representa o estado que o firmware aplicou ao acionamento. A confirmação de corrente real na carga depende de medição adicional. Essa distinção deve ser explicada no vídeo.
+## Materiais e validação
 
-[Arquivos do dashboard](dashboard/README.md)
+[Codigo](codigo/README.md) · [Diagramas](diagramas/README.md) · [Materiais de apoio](materiais/README.md)
+
+Vídeo publicado. Arquivos finais aguardam envio do instrutor. Esta atualização documenta o conteúdo do vídeo; não representa um novo ensaio de bancada. Ao publicar o sketch, registrar revisão da placa, bibliotecas/core, opções de compilação e resultado do teste.
+
+[Voltar ao curso](../../README.md) · [Preparação](../../docs/comece-aqui.md)
