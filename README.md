@@ -14,7 +14,7 @@ Siga a numeração dos vídeos: a playlist pode aparecer em ordem decrescente.
 | 02 | Arduino Cloud, conexão e LED GPIO48 pelo dashboard | [Guia](aulas/aula-02-arduino-cloud/README.md) | [Assistir](https://www.youtube.com/watch?v=888dKlWo-rY) |
 | 03 | Lâmpada pelo relé 0 com MCP23017 e dashboard | [Guia](aulas/aula-03-primeira-luz/README.md) | [Assistir](https://www.youtube.com/watch?v=JegsfpEbqhA) |
 | 04 | Arduino IoT Remote e integração com Alexa | [Guia](aulas/aula-04-dashboard/README.md) | [Assistir](https://www.youtube.com/watch?v=hU-_Ni0BwfI) |
-| 05 | Interruptor inteligente: duas lâmpadas com um interruptor e Arduino Cloud | [Guia e circuito](aulas/aula-05/README.md) | Link a adicionar |
+| 05 | Interruptor inteligente | [Guia e circuito](aulas/aula-05/README.md) | [Assistir](https://youtu.be/GEtvLjYQS2M) |
 
 **Status:** aulas 1 a 4 publicadas, introdutórias e baseadas no código padrão do Arduino Cloud. Elas não possuem códigos ou circuitos separados para download. A aula 5 já possui descrição e imagem do circuito neste repositório.
 
@@ -31,7 +31,7 @@ A aula 3 demonstra uma lâmpada em **220 Vca**, com a placa alimentada em **12 V
 
 As aulas 1 a 4 contêm somente os guias e os links dos vídeos. Não há arquivos de código ou circuito pendentes nessas aulas.
 
-A [aula 5](aulas/aula-05/README.md) está preparada com as pastas [codigo/](aulas/aula-05/codigo/README.md) e [circuito/](aulas/aula-05/circuito/README.md). A descrição da aula e a imagem do circuito estão disponíveis. O link do vídeo será adicionado. Os caminhos das primeiras aulas foram preservados para manter os links compartilhados.
+A [aula 5](aulas/aula-05/README.md) está preparada com as pastas [codigo/](aulas/aula-05/codigo/README.md) e [circuito/](aulas/aula-05/circuito/README.md). A descrição da aula e a imagem do circuito estão disponíveis. O [vídeo da aula 5](https://youtu.be/GEtvLjYQS2M) também está disponível. Os caminhos das primeiras aulas foram preservados para manter os links compartilhados.
 
 - [Referência da ZAR](docs/hardware-zar.md)
 - [Solução de problemas](docs/solucao-de-problemas.md)
