@@ -1,4 +1,4 @@
-# Aula 05 — Transforme um interruptor simples em um interruptor inteligente
+# Aula 5-Interruptor inteligente
 
 [Voltar ao curso](../../README.md)
 
@@ -49,7 +49,7 @@ A imagem foi fornecida pelo instrutor e está preservada sem alterações. É um
 - Duas lâmpadas e respectivas conexões aos relés 0 e 1.
 - Arduino Cloud configurado conforme as aulas anteriores.
 - [Pasta dos códigos](codigo/README.md).
-- Vídeo: link a adicionar.
+- [Assistir à aula 5 no YouTube](https://youtu.be/GEtvLjYQS2M).
 
 As aulas 1 a 4 permanecem introdutórias, sem arquivos de código ou circuito separados para download.
 
