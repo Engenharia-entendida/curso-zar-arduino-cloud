@@ -4,9 +4,9 @@ As aulas 1 a 4 são introdutórias e não possuem código ou circuito separado p
 
 ## Aula 5 preparada
 
-- [Guia da aula 5](../aulas/aula-05/README.md)
-- [Código](../aulas/aula-05/codigo/README.md)
-- [Circuito](../aulas/aula-05/circuito/README.md)
+- [Guia da aula 5](../aulas/aula-05-interruptor-inteligente/README.md)
+- [Código](../aulas/aula-05-interruptor-inteligente/codigo/README.md)
+- [Circuito](../aulas/aula-05-interruptor-inteligente/circuito/README.md)
 
 ## Envio pelo GitHub
 
