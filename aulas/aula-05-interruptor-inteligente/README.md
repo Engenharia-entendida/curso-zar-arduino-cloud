@@ -36,7 +36,7 @@ Assim, interruptor e dashboard participam do mesmo controle. A posição física
 
 ## Circuito da aula
 
-![Circuito ilustrativo da aula 5: interruptor e duas lâmpadas com a ZAR](circuito/button.png)
+![Circuito ilustrativo da aula 5: interruptor e duas lâmpadas com a ZAR](circuito/CircuitoAula5.png)
 
 [Ver a imagem e as observações do circuito](circuito/README.md).
 
@@ -48,7 +48,7 @@ A imagem foi fornecida pelo instrutor e está preservada sem alterações. É um
 - Interruptor simples de posição mantida.
 - Duas lâmpadas e respectivas conexões aos relés 0 e 1.
 - Arduino Cloud configurado conforme as aulas anteriores.
-- [Pasta dos códigos](codigo/README.md).
+- [Parte 1 — Uma lâmpada](codigo/Parte1/Parte1.ino) · [Parte 2 — Duas lâmpadas](codigo/Parte2/Parte2.ino) · [Configuração](codigo/README.md).
 - [Assistir à aula 5 no YouTube](https://youtu.be/GEtvLjYQS2M).
 
 As aulas 1 a 4 permanecem introdutórias, sem arquivos de código ou circuito separados para download.
