@@ -63,4 +63,4 @@ Esta é uma aula introdutória, baseada no código padrão gerado pelo Arduino C
 
 Os códigos e circuitos do curso serão disponibilizados **a partir da aula 5**.
 
-[Voltar ao curso](../../README.md) · [Próxima etapa: aula 5](../aula-05/README.md)
+[Voltar ao curso](../../README.md) · [Próxima etapa: aula 5](../aula-05-interruptor-inteligente/README.md)
