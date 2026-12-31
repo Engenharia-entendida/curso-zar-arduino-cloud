@@ -1,10 +1,10 @@
 # Automação residencial com ZAR V1 e Arduino Cloud
 
-Curso gratuito do canal **Engenharia Entendida — Eng. DhanuzioAA**, com a **Zion Automation**. Este repositório acompanha as quatro aulas introdutórias publicadas e inclui a descrição e a imagem do circuito da aula 5.
+Curso gratuito do canal **Engenharia Entendida — Eng. DhanuzioAA**, com a **Zion Automation**. Aqui você encontra os guias das aulas 1 a 6, os exemplos de código e o circuito do interruptor inteligente.
 
 ▶️ [Assistir à playlist completa](https://www.youtube.com/playlist?list=PLEWwp4-SKdTs)
 
-## Aulas publicadas
+## Aulas do curso
 
 Siga a numeração dos vídeos: a playlist pode aparecer em ordem decrescente.
 
@@ -15,13 +15,14 @@ Siga a numeração dos vídeos: a playlist pode aparecer em ordem decrescente.
 | 03 | Lâmpada pelo relé 0 com MCP23017 e dashboard | [Guia](aulas/aula-03-primeira-luz/README.md) | [Assistir](https://www.youtube.com/watch?v=JegsfpEbqhA) |
 | 04 | Arduino IoT Remote e integração com Alexa | [Guia](aulas/aula-04-dashboard/README.md) | [Assistir](https://www.youtube.com/watch?v=hU-_Ni0BwfI) |
 | 05 | Interruptor inteligente | [Guia e circuito](aulas/aula-05-interruptor-inteligente/README.md) | [Assistir](https://youtu.be/GEtvLjYQS2M) |
+| 06 | Interruptor inteligente com display OLED | [Guia e código](aulas/aula-06-display-oled/README.md) | Link a adicionar |
 
-**Status:** aulas 1 a 4 publicadas, introdutórias e baseadas no código padrão do Arduino Cloud. Elas não possuem códigos ou circuitos separados para download. A aula 5 já possui descrição e imagem do circuito neste repositório.
+**Status:** aulas 1 a 4 publicadas, introdutórias e baseadas no código padrão do Arduino Cloud. Elas não possuem códigos ou circuitos separados para download. As aulas 5 e 6 incluem os sketches do curso.
 
 ## Comece por aqui
 
 1. Leia a [preparação da bancada](docs/comece-aqui.md).
-2. Assista às aulas na ordem 1 → 2 → 3 → 4.
+2. Assista às aulas na ordem 1 → 2 → 3 → 4 → 5 → 6.
 3. Consulte o guia da aula e suas notas técnicas.
 4. Para os próximos projetos, consulte a [aula 5](aulas/aula-05-interruptor-inteligente/README.md), sobre o interruptor inteligente, com a imagem do circuito disponível.
 
@@ -54,4 +55,3 @@ ZAR V1 com ESP32-S3 N16R2, alimentação DC_IN de 9 a 24 Vcc, 16 relés SRD-05VD
 Abra uma Issue informando aula, revisão da placa, versão do código e erro observado. Não publique senhas, Secret Keys, tokens ou capturas com credenciais.
 
 Curso de acesso gratuito. Uma licença de reutilização ainda será definida pelo responsável. Consulte a Zion Automation para redistribuição ou uso comercial do conteúdo.
-
